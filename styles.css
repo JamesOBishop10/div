@@ -1,0 +1,325 @@
+/* =========================
+   variables & reset
+   ========================= */
+:root {
+  --bg1: #667eea;
+  --bg2: #764ba2;
+  --panel-bg: #ffffff;
+  --muted: #6b7280;
+  --accent: #2b9fd3;
+  --success: #27ae60;
+  --danger: #e74c3c;
+  --card-radius: 14px;
+  --max-width: 900px;
+  --page-pad: 28px;
+  --shadow: 0 18px 40px rgba(15, 23, 42, .08);
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", "Courier New", monospace;
+}
+
+* {
+  box-sizing: border-box
+}
+
+html,
+body {
+  height: 100%
+}
+
+.mythic-overlay {
+  position: absolute;
+  inset: 0;
+  background-image: url('images/drgn.png');
+  /* Path to your image */
+  background-size: cover;
+  background-position: center;
+  opacity: 0.2;
+  pointer-events: none;
+  mix-blend-mode: overlay;
+}
+
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  color: #223;
+  background: linear-gradient(180deg, var(--bg1), var(--bg2));
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  padding: 20px 0;
+}
+
+/*"C:\Users\job19\Coding-Programming\cleaned-containers-project\images\drgn.png"*/
+
+
+
+/* wrapper to center content */
+.wrap {
+  width: min(92%, var(--max-width));
+  margin: 0 auto;
+  margin-top: 0px;
+  position: relative;
+  z-index: 1;
+}
+
+/* header */
+.site-header .wrap {
+  text-align: center;
+  padding: 12px 0 30px;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: 28px;
+  color: #1f2937;
+  background: rgba(255, 255, 255, .92);
+  display: inline-block;
+  padding: 14px 22px;
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+
+/* showcase card */
+.element-showcase {
+  margin: 24px 0;
+  border-radius: var(--card-radius);
+  background: var(--panel-bg);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(15, 23, 42, .04);
+}
+
+.h2 {
+
+  font-weight: 600;
+  margin: 0 0 12px;
+  color: rgb(97, 91, 87);
+  padding: 4px 0;
+  text-align: center;
+}
+
+
+/* header area with patterned look */
+.showcase-header {
+  padding: 18px 20px;
+  background: linear-gradient(180deg, var(--bg1), var(--bg2));
+  background-color: rgba(112, 76, 173, 0.95);
+  color: #fff;
+}
+
+
+
+.element-name {
+  font-family: var(--mono);
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.element-sub {
+  opacity: .9;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+/* body area */
+.showcase-body {
+  padding: 20px;
+  background: #fbfdff;
+}
+
+/* when / avoid rows */
+.when-avoid {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.when,
+.avoid {
+  flex: 1 1 260px;
+  min-width: 220px;
+}
+
+.badge {
+  display: inline-block;
+  font-weight: 700;
+  padding: 6px 10px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+.badge.success {
+  background: var(--success);
+  color: #fff
+}
+
+.badge.danger {
+  background: var(--danger);
+  color: #fff
+}
+
+.panel {
+  background: #fff;
+  border-radius: 10px;
+  padding: 12px 14px;
+  border-left: 4px solid rgba(43, 159, 211, .12);
+  color: #111827;
+  box-shadow: 0 6px 18px rgba(2, 6, 23, .09);
+}
+
+/* live example area */
+.live-example {
+
+  background: #fff;
+  padding: 14px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(2, 6, 23, .5);
+}
+
+.live-label {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+/* demo area */
+.demo {
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.demo-div {
+  background: #eaf7ff;
+  border: 1px solid rgba(43, 159, 211, .2);
+  color: #0b2540;
+}
+
+.demo-nested {
+  margin-top: 8px;
+  margin-left: 12px;
+  background: #fff;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid rgba(15, 23, 42, .03)
+}
+
+
+
+/* code snippet */
+.code-snippet {
+  background: #1f2937;
+  color: #e6eef6;
+  padding: 12px;
+  border-radius: 8px;
+  font-family: var(--mono);
+  overflow: auto;
+  margin: 8px 0 0;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+
+/* footer */
+.site-footer .wrap {
+  padding: 28px 0 0;
+  text-align: center;
+  color: rgb(15, 23, 42);
+}
+
+/* utility */
+.hidden {
+  display: none
+}
+
+/* responsive */
+@media (max-width:880px) {
+  .when-avoid {
+    flex-direction: column
+  }
+
+  .site-header h1 {
+    font-size: 22px;
+    padding: 10px 14px
+  }
+
+  .element-name {
+    font-size: 16px
+  }
+}
+
+/* ----- Copy-to-clipboard UI ----- */
+.code-wrapper {
+  position: relative;
+  margin-bottom: 12px;
+  /* keep spacing around the code block */
+}
+
+.copy-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: #ffffff;
+  border: 1px solid rgba(2, 6, 23, .06);
+  padding: 6px 10px;
+  font-size: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 8px 18px rgba(2, 6, 23, .06);
+  transition: transform .12s ease, background .12s ease;
+  user-select: none;
+}
+
+.copy-btn:hover {
+  transform: translateY(-2px);
+}
+
+.copy-btn:active {
+  transform: translateY(0);
+}
+
+.copy-btn:focus {
+  outline: 3px solid rgba(43, 159, 211, .18);
+  outline-offset: 2px;
+}
+
+/* visual "copied" state */
+.copy-btn.copied {
+  background: #2b9fd3;
+  color: #fff;
+  border-color: rgba(0, 0, 0, 0.08);
+}
+
+/* mobile tweak: move button inside content flow for very narrow screens */
+@media (max-width:520px) {
+  .copy-btn {
+    position: relative;
+    display: inline-block;
+    margin: 8px 0 0;
+    right: auto;
+    top: auto;
+  }
+
+  .code-wrapper {
+    padding-top: 0;
+  }
+}
+
+/* ensure code-snippet itself remains selectable */
+.code-snippet {
+  -webkit-user-select: text;
+  user-select: text;
+  padding-top: 40px;
+  /* make room for the absolute button so text doesn't overlap */
+}
+
+@media (max-width:520px) {
+  .code-snippet {
+    padding-top: 12px;
+  }
+}
